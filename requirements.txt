@@ -1,0 +1,15 @@
+unstructured[pdf]>=0.15.0
+langchain-core>=0.3.0
+langchain-pinecone>=0.2.0
+langchain-classic>=0.1.0
+langchain-google-genai>=2.0.0
+langchain-huggingface>=0.1.0
+pinecone>=5.0.0
+langgraph>=0.2.0
+sentence-transformers>=3.0.0
+streamlit>=1.38.0
+python-dotenv>=1.0.0
+
+# Optional semantic cache backend (only needed if ENABLE_CACHE=true)
+valkey>=6.0.0
+# betterdb-semantic-cache  # install separately per your internal registry instructions
